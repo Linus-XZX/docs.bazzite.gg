@@ -20,3 +20,4 @@ title: Advanced Guides
 - [**Enabling TRIM on LUKS-Encrypted Drives**](/Advanced/trim-on-luks.md)
 - [**How to Modify Initramfs and Dracut**](/Advanced/dracut-and-initramfs.md)
 - [**Creating A Custom Bazzite Image**](/Advanced/creating_custom_image.md)
+- [**Manually Recover a Boot Partition**](/Advanced/manually-recover-boot-part.md)
